@@ -61,10 +61,4 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Roteiro sugerido para o vídeo
 
-1. Apresentar o problema: decisão rápida em risco climático agrícola e queimadas.
-2. Demonstrar os filtros, o mapa, a linha temporal e o gráfico de déficit hídrico.
-3. Mostrar o spinner e explicar o cache.
-4. Aprovar ou rejeitar um insight no centro de decisão humana.
-5. Abrir rapidamente as pastas `providers/`, `pipelines/`, `features/`, `state/` e `ui/` para evidenciar a autoria e a arquitetura.
