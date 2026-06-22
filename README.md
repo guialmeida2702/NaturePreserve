@@ -1,4 +1,4 @@
-# AgroShield AI
+# NaturePreserve
 
 Dashboard interativo em Streamlit para apoiar decisões agrícolas e ambientais em cenários de seca, calor extremo e risco de queimadas. A POC transforma dados satelitais, climáticos e geolocalizados simulados em indicadores de criticidade, mapas, tendências e um fluxo de confirmação humana para envio de alertas.
 
